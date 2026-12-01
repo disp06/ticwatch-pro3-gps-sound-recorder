@@ -1,0 +1,7 @@
+<resources>
+    <color name="background">#000000</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="record_red">#D32F2F</color>
+    <color name="text_dim">#9E9E9E</color>
+    <color name="ic_launcher_background">#1A237E</color>
+</resources>
